@@ -1,0 +1,41 @@
+p{
+    /* display:inline-block; */
+    border:2px solid black;
+  
+
+    
+
+}
+h1{
+    display:inline;
+}
+
+/* .box{
+    box-shadow: -10px  10px 100px  rgb(85, 192, 8);
+} */
+
+ /* {
+  width: 100%;
+  height: auto;
+} */
+
+/* .wrapper {
+  height: 300px;
+  width: 1000px; 
+  background-image: url("https://images.pexels.com/photos/842711/pexels-photo-842711.jpeg");
+  background-size:auto;
+  background-position:center;
+} */
+.wrapper{
+    border: 2px solid black;
+    height: 800px;
+    width: 800px;
+    background-image: url("https://images.pexels.com/photos/842711/pexels-photo-842711.jpeg");
+    /* contain -> take img main size and fill extra space if needed */
+    /* cover -> take img full space and cut extra part if needed  */
+    background-size:contain; 
+    background-repeat:repeat-y;
+    /* where to start */
+    background-position:center;
+
+}
